@@ -1,0 +1,11 @@
+{
+  "name": "nargan-pages",
+  "private": true,
+  "license": "MPL-2.0",
+  "scripts": {
+    "deploy": "wrangler pages deploy public --project-name nargan --commit-dirty=true"
+  },
+  "devDependencies": {
+    "wrangler": "^4.40.0"
+  }
+}
